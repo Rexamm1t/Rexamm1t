@@ -18,6 +18,5 @@ href="https://github.com/Rexamm1t/Extract"
       <p class="color-fg-muted my-2">One moment please...</p>
 </div>
 ### I am studying Rust. And I can write in C & C++...
-![](https://github-contributor-stats.vercel.app/api?username=Rexamm1t&limit=3&theme=dark&combine_all_yearly_contributions=true)
-### I am the founder and developer NextRAM. Honestly, I'm not proud of this project. It was an interesting experience, but it's just not my thing. I prefer low-level programming.
+## I am the founder and developer NextRAM. Honestly, I'm not proud of this project. It was an interesting experience, but it's just not my thing. I prefer low-level programming.
 I will be very happy to work on something together)
